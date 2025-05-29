@@ -1,0 +1,52 @@
+# OrigemZ Extraction Server - Wiki
+
+## Overview
+
+**OrigemZ Extraction Server** is a modular and highly optimized extraction/event system for DayZ servers.  
+It is designed to provide dynamic PvPvE events, extractions, and lobby management with maximum performance and flexibility.
+
+---
+
+## Main Features
+
+- **Dynamic Extraction Events:**  
+  Create and manage extraction points, lobbies, and event areas anywhere on the map.
+
+- **Flexible Trigger System:**  
+  Supports multiple trigger types (`TELEPORT`, `LOBBY`, `EVENT`, `EXTRACTION`) with customizable shapes and behaviors.
+
+- **Automatic Player Management:**  
+  Handles player entry, extraction, and event flow automatically, including VIP and admin support.
+
+- **Highly Configurable:**  
+  All settings, positions, and behaviors are defined in easy-to-edit JSON files.
+
+- **Integrated HUD and Notifications:**  
+  Players receive clear feedback and instructions via custom HUD and notification systems.
+
+- **Anti Glitch:**  
+  Automatically kills players who try to log in area of the event or join the event using fly hack or other cheats..
+
+---
+
+## Performance & Optimization
+
+- **Efficient Trigger Checks:**  
+  The mod uses optimized spatial checks and event logic to minimize server load, even with many active triggers and players.
+
+- **Smart Teleportation:**  
+  Teleportation and extraction logic avoid unnecessary calculations and only run when needed.
+
+- **Minimal Tick Impact:**  
+  All heavy operations are distributed or run asynchronously, ensuring smooth gameplay and no server lag.
+
+- **Lightweight Data Handling:**  
+  Configuration and runtime data are kept in memory-efficient structures, and all file operations are optimized for speed.
+
+---
+
+## Config files
+* GeneralSetting.json
+* ExtractionTriggers.json
+* InEventSpawnPoints.json
+
