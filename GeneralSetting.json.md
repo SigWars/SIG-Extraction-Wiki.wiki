@@ -22,3 +22,34 @@
 | **TimeToStartBlackScreen**   | int   | When the teleport countdown reaches this value (in seconds), the player will see a black screen.                                                                 |
 | **EnablePlayerCounter**      | bool           | Enables the player counter in the event.                                                                                                                         |
 | **AdminsList**               | TStringArray   | List of admins who can enter in event anytime.                                                                                            |
+
+## Config Reference:
+
+```json
+{
+    "DebugLevel": 5,
+    "MinPlayersInServer": 1,
+    "ServerInitWaitTime": 10,
+    "IntervalbeetwenEvents": 10,
+    "EntraceTeleportTime": 10,
+    "TimeToCloseTeleports": 60,
+    "LobbyEventStartTime": 10,
+    "EventDurationTime": 60,
+    "MaxPlayerPerEvent": 10,
+    "ExtractionOpenTime": 45,
+    "ExtractionTeleportTime": 10,
+    "CreateExtractionMarker": 2,
+    "CreateTeleportsMarker": 1,
+    "CardModel": "PunchedCard",
+    "ReturnCardOnLeaveLobby": 0,
+    "KillPlayerOnEnd": 0,
+    "CustomTeleportPosition": "3713.081299 402.562042 5987.016602|-67.769028 0.000000 -0.000000",
+    "NotifyOnOpened": 1,
+    "NotifyOnExtractionSpawn": 1,
+    "TimeToStartBlackScreen": 1,
+    "EnablePlayerCounter": 1,
+    "AdminsList": [
+        "STEAMID",
+        "STEAMID2"
+    ]
+}
