@@ -21,7 +21,7 @@
 | **NotifyOnExtractionSpawn**  | bool           | If true, notifies players inside the event when extraction is opened.                                                                                            |
 | **TimeToStartBlackScreen**   | int   | When the teleport countdown reaches this value (in seconds), the player will see a black screen.                                                                 |
 | **EnablePlayerCounter**      | bool           | Enables the player counter in the event.                                                                                                                         |
-| **AdminsList**               | TStringArray   | List of admins who can enter in event anytime.                                                                                            |
+| **AdminsList**               | TStringArray   | List of admins who can enter in event anytime. Add you steam to not be killed by KillPlayerOnEnd                                                                                           |
 
 ## Config Reference:
 
