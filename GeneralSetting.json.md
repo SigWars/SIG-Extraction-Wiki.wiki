@@ -16,7 +16,7 @@
 | **CardModel**                | string         | Name of the card/entity required for the entrance teleport.                                                                                                      |
 | **ReturnCardOnLeaveLobby**   | bool           | If true, returns the card to the player when leaving the lobby. If false, does not return the card.                                                              |
 | **KillPlayerOnEnd**          | bool           | If true, kills the player at the end of the event or if a cheater and not in event. If false, teleports player near entrance.                                    |
-| **CustomTeleportPosition**   | string         | If `KillPlayerOnEnd` is false: Teleports player to this position at event end or if cheater and not in event. Format: `"x y z|yaw pitch roll"`                     |
+| **CustomTeleportPosition**   | string         | If `KillPlayerOnEnd` is false: Teleports player to this position at event end or if cheater and not in event. Format: `x y z\|yaw pitch roll`                     |
 | **NotifyOnOpened**           | bool           | If true, notifies all players when the event is opened.                                                                                                          |
 | **NotifyOnExtractionSpawn**  | bool           | If true, notifies players inside the event when extraction is opened.                                                                                            |
 | **TimeToStartBlackScreen**   | int   | When the teleport countdown reaches this value (in seconds), the player will see a black screen.                                                                 |
