@@ -50,7 +50,7 @@ It is designed to provide dynamic PvPvE events, extractions, and lobby managemen
 
 ## Config files
 * GeneralSetting.json
-* ExtractionTriggers.json
+* [ExtractionTriggers.json](https://github.com/SigWars/SIG-Extraction-Wiki/wiki/ExtractionTriggers.json)
 * InEventSpawnPoints.json
 
 ## Credits:
