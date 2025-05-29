@@ -54,11 +54,6 @@ It is designed to provide dynamic PvPvE events, extractions, and lobby managemen
 
 ---
 
-## Config files
-* [GeneralSetting.json](https://github.com/SigWars/SIG-Extraction-Wiki/wiki/GeneralSetting.json)
-* [ExtractionTriggers.json](https://github.com/SigWars/SIG-Extraction-Wiki/wiki/ExtractionTriggers.json)
-* [InEventSpawnPoints.json](https://github.com/SigWars/SIG-Extraction-Wiki/wiki/InEventSpawnPoints.json)
-
 ## Credits:
 #3RNO for sounds and BlackScreen effect class
 
