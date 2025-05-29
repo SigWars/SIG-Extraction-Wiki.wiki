@@ -1,5 +1,11 @@
 # OrigemZ Extraction - Wiki
 
+![Extractions Opened](https://github.com/SigWars/SIG-Extraction-Wiki/blob/main/joining.png?raw=true)
+<br>
+![Extractions Opened](https://github.com/SigWars/SIG-Extraction-Wiki/blob/main/lobby.png?raw=true)
+<br>
+![Extractions Opened](https://github.com/SigWars/SIG-Extraction-Wiki/blob/main/extractions_opened.png?raw=true)
+
 ## Overview
 
 **OrigemZ Extraction** is a modular and highly optimized extraction/event system for DayZ servers.  
