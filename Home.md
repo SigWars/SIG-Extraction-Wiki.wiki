@@ -2,7 +2,7 @@
 
 ## Overview
 
-**OrigemZ Extraction Server** is a modular and highly optimized extraction/event system for DayZ servers.  
+**OrigemZ Extraction** is a modular and highly optimized extraction/event system for DayZ servers.  
 It is designed to provide dynamic PvPvE events, extractions, and lobby management with maximum performance and flexibility.
 
 ---
