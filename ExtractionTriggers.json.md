@@ -12,11 +12,13 @@
 | **destinationPos** | string | If empty: Manager will automatically teleport to the correct positions based on all triggerType.<br>If triggerType is `TELEPORT:` not used.<br>If triggerType is `LOBBY` and not empty: Will put player inside the event on this position, otherwise will teleport player to event using InEventSpawnPoints.json.<br>If triggerType is `EVENT` and KillPlayerOnEnd is false: Will teleport player to this position on event end.<br>If triggerType is `EXTRACTION` and not empty: Will teleport player to this position on extract from event, or if empty will teleport player to a random position near the entrance trigger based on offset.<br>Value format: `"x y z|yaw pitch roll"` |
 | **debugDraw**    | bool   | Draw trigger collision for debug purposes, only work using client debug .exe |
 
+-- 
+
 ## Notes:
-- LOBBY and EVENT triggers must cover the entire area where the player can move.
-- Triggers of the same type cannot overlap each other; their areas must not intersect.
+- **LOBBY and EVENT triggers must cover the entire area where the player can move.**
+- **Triggers of the same type cannot overlap each other; their areas must not intersect.**
 
-
+--
 
 ## Config Reference:
 
