@@ -10,7 +10,7 @@
 | **radius**       | float  | Radius for `SPHERICAL` collision type. |
 | **offset**       | int    | Radius offset for teleportation, used to calculate the destination position when a player is extracted from the event and the default destination position is not used. |
 | **destinationPos** | string | If empty: Manager will automatically teleport to the correct positions based on all triggerType.<br>If triggerType is `TELEPORT:` not used.<br>If triggerType is `LOBBY` and not empty: Will put player inside the event on this position, otherwise will teleport player to event using InEventSpawnPoints.json.<br>If triggerType is `EVENT` and KillPlayerOnEnd is false: Will teleport player to this position on event end.<br>If triggerType is `EXTRACTION` and not empty: Will teleport player to this position on extract from event, or if empty will teleport player to a random position near the entrance trigger based on offset.<br>Value format: `"x y z|yaw pitch roll"` |
-| **debugDraw**    | bool   | Draw trigger collision for debug purposes, only work using client debug .exe |
+| **debugDraw**    | bool   | Draw trigger collision for debug purposes, only work using DayZDiag_x64.exe |
 
 -- 
 
