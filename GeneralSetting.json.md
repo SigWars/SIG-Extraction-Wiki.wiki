@@ -9,7 +9,7 @@
 | **LobbyEventStartTime**      | int   | Waiting time (in seconds) in the lobby after closing the entrance teleport. Countdown to event start.                                                            |
 | **EventDurationTime**        | int   | Duration (in seconds) of the event.                                                                                                                              |
 | **MaxPlayerPerEvent**        | int            | Maximum number of players in the event. When this value is reached, the event starts immediately without waiting for the teleport closing countdown.              |
-| **ExtractionOpenTime**       | int   | Time (in seconds) when extractions will open. Example: If EventDurationTime = 60 and ExtractionOpenTime = 45, extractions open after 15 seconds.                 |
+| **ExtractionOpenTime**       | int   | Time (in seconds) when extractions will open. `EventDurationTime - ExtractionOpenTime = time` to open extractions after event start                 |
 | **ExtractionTeleportTime**   | int   | Time (in seconds) the extraction takes to teleport the player.                                                                                                   |
 | **CreateExtractionMarker**   | int            | `0 - Disable`, `1 - 2D Marker`, `2 - 3D Marker`.                                                                                                                |
 | **CreateTeleportsMarker**    | int            | `0 - Disable`, `1 - 2D Marker`, `2 - 3D Marker`.                                                                                                                         |
