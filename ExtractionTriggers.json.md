@@ -2,13 +2,13 @@
 |------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **triggerType**  | int    | `0 - TELEPORT`, `1 - LOBBY`, `2 - EVENT`, `3 - EXTRACTION` |
 | **name**         | string | Name of the trigger, used for markers and logs. |
-| **isOpened**     | bool   | Is the trigger opened for players? |
+| **isOpened**     | bool   | Automatically managed |
 | **position**     | string | Position of the trigger in format `"x y z|yaw pitch roll"` |
 | **collisionType**| int    | `0 - SQUARED`, `1 - SPHERICAL`, `2 - CYLINDRICAL` |
 | **mins_radius**  | string | Minimum radius for `SQUARED` or `CYLINDRICAL` collision type, format: `"x y z"` |
 | **maxs_height**  | string | Maximum height for `SQUARED` or `CYLINDRICAL` collision type, format: `"x y z"` |
 | **radius**       | float  | Radius for `SPHERICAL` collision type. |
-| **offset**       | int    | Radius offset for teleportation, used to calculate the destination position when a player is extracted from the event and the default destination position is not used. |
+| **offset**       | int    | Used in the TELEPORT trigger: Teleport radius offset, used to calculate the distance to the destination position when a player is extracted and destinationPos = "". if the value is 300 the player will be teleported in a radius of 300 meters around the teleport where he entered the event. |
 | **destinationPos** | string | If empty: Manager will automatically teleport to the correct positions based on all triggerType.<br>If triggerType is `TELEPORT:` not used.<br>If triggerType is `LOBBY` and not empty: Will put player inside the event on this position, otherwise will teleport player to event using InEventSpawnPoints.json.<br>If triggerType is `EVENT` and KillPlayerOnEnd is false: Will teleport player to this position on event end.<br>If triggerType is `EXTRACTION` and not empty: Will teleport player to this position on extract from event, or if empty will teleport player to a random position near the entrance trigger based on offset.<br>Value format: `"x y z|yaw pitch roll"` |
 | **debugDraw**    | bool   | Draw trigger collision for debug purposes, only work using DayZDiag_x64.exe |
 
