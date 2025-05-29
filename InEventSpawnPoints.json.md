@@ -1,6 +1,6 @@
 | Field      | Type   | Description                                                                                                   |
 |------------|--------|---------------------------------------------------------------------------------------------------------------|
-| **Name**   | string | Name of the spawn position.                                                                                   |
+| **Name**   | string | Name of the spawn position, Name showed in marker.                                                                                  |
 | **position** | string | Position in the format `"x y z|yaw pitch roll"`.                                                            |
 | **inUse**  | bool   | Whether the spawn position is currently in use. *(Don't worry about this, the manager will always handle it.)* |
 
