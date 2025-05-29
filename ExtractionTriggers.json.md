@@ -3,7 +3,7 @@
 | **triggerType**  | int    | `0 - TELEPORT`, `1 - LOBBY`, `2 - EVENT`, `3 - EXTRACTION` |
 | **name**         | string | Name of the trigger, used for markers and logs. |
 | **isOpened**     | bool   | Automatically managed |
-| **position**     | string | Position of the trigger in format `"x y z|yaw pitch roll"` |
+| **position**     | string | Position of the trigger in format `x y z\|yaw pitch roll` |
 | **collisionType**| int    | `0 - SQUARED`, `1 - SPHERICAL`, `2 - CYLINDRICAL` |
 | **mins_radius**  | string | Minimum radius for `SQUARED` or `CYLINDRICAL` collision type, format: `"x y z"` |
 | **maxs_height**  | string | Maximum height for `SQUARED` or `CYLINDRICAL` collision type, format: `"x y z"` |
