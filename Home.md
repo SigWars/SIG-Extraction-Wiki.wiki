@@ -1,4 +1,4 @@
-# OrigemZ Extraction Server - Wiki
+# OrigemZ Extraction - Wiki
 
 ## Overview
 
