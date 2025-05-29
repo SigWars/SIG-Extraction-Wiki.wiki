@@ -35,7 +35,7 @@ It is designed to provide dynamic PvPvE events, extractions, and lobby managemen
 ## Performance & Optimization
 
 - **Efficient Trigger Checks:**  
-  The mod uses optimized spatial checks and event logic to minimize server load, even with many active triggers and players.
+  The mod uses Enum's to optimized spatial checks and event logic to minimize server load, even with many active triggers and players.
 
 - **Smart Teleportation:**  
   Teleportation and extraction logic avoid unnecessary calculations and only run when needed.
