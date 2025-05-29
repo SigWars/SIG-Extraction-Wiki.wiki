@@ -18,14 +18,17 @@ It is designed to provide dynamic PvPvE events, extractions, and lobby managemen
 - **Automatic Player Management:**  
   Handles player entry, extraction, and event flow automatically, including VIP and admin support.
 
+- **Anti Glitch:**  
+  Automatically kills players who try to log in the event area or join the event using fly hack or other cheats.
+
+- **Automatic Map Markers:**  
+  Handles map markers automatically (currently supported for Expansion Navigation).
+
 - **Highly Configurable:**  
   All settings, positions, and behaviors are defined in easy-to-edit JSON files.
 
 - **Integrated HUD and Notifications:**  
   Players receive clear feedback and instructions via custom HUD and notification systems.
-
-- **Anti Glitch:**  
-  Automatically kills players who try to log in area of the event or join the event using fly hack or other cheats..
 
 ---
 
@@ -49,4 +52,7 @@ It is designed to provide dynamic PvPvE events, extractions, and lobby managemen
 * GeneralSetting.json
 * ExtractionTriggers.json
 * InEventSpawnPoints.json
+
+## Credits:
+#3RNO for sounds and BlackScreen effect class
 
